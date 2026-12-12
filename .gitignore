@@ -1,0 +1,13 @@
+# Python & Secrets
+venv/
+__pycache__/
+*.pyc
+.env
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/output/*
+!backend/output/.gitkeep
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
